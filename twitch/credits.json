@@ -1,0 +1,93 @@
+{
+  "title": "Music, Sound & Video Credits",
+  "subtitle": "Attribution for the creative work featured on the stream",
+  "licenseInfo": "License terms may vary by asset and may change over time. Review the source website for current usage permissions and attribution requirements.",
+  "sections": [
+    {
+      "title": "🎵 Music",
+      "items": [
+        {
+          "title": "Monster",
+          "titleUrl": "https://www.youtube.com/watch?v=kOtGXBRdESw",
+          "creator": "Approaching Nirvana",
+          "usage": "Main Intro - Part One",
+          "source": "Approaching Nirvana",
+          "sourceUrl": "https://www.approachingnirvana.com/twitch",
+          "info": "Music by Approaching Nirvana http://youtube.com/user/approachingnirvana Check out Approaching Nirvana on Spotify: http://bit.ly/AN_Spotify"
+        },
+        {
+          "title": "Interstellar",
+          "titleUrl": "https://www.youtube.com/watch?v=S5_Mf04nbLw",
+          "creator": "Laszlo",
+          "usage": "All Intros - Part Two",
+          "source": "Monstercat",
+          "sourceUrl": "https://www.monstercat.com/music"
+        },
+        {
+          "title": "Halloween Spooky Music",
+          "titleUrl": "https://pixabay.com/music/scary-childrens-tunes-halloween-spooky-music-413648/",
+          "creator": "Ievgen Poltavskyi",
+          "usage": "Spooky intro - Part One",
+          "source": "Pixabay",
+          "sourceUrl": "https://pixabay.com/users/hitslab-47305729/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=413648",
+          "info": "Music by Ievgen Poltavskyi from Pixabay"
+        },
+        {
+          "title": "Jingle Bells",
+          "titleUrl": "",
+          "creator": "Kevin MacLeod",
+          "usage": "Christmas intro - Part One",
+          "source": "incompetech.com",
+          "sourceUrl": "https://incompetech.com/music/royalty-free?isrc=USUAN1100187",
+          "info": "\"Jingle Bells\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "title": "305",
+          "titleUrl": "https://www.youtube.com/watch?v=uEOavBkGV9k",
+          "creator": "Approaching Nirvana",
+          "usage": "Ending Song",
+          "source": "Approaching Nirvana",
+          "sourceUrl": "https://www.approachingnirvana.com/twitch",
+          "info": "Music by Approaching Nirvana http://youtube.com/user/approachingnirvana Check out Approaching Nirvana on Spotify: http://bit.ly/AN_Spotify"
+        }
+      ]
+    },
+    {
+      "title": "🔊 Sound Effects",
+      "items": [
+        {
+          "title": "Subscriber Alert",
+          "titleUrl": "https://pixabay.com/sound-effects/musical-positive-logo-opener-13622/",
+          "creator": "Aleksandr Karabanov",
+          "usage": "Subscriber alert",
+          "source": "Pixabay",
+          "sourceUrl": "https://pixabay.com/users/muzaproduction-24990238/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=13622",
+          "info": "Sound Effect by Aleksandr Karabanov from Pixabay"
+        },
+        {
+          "title": "Raid Alert",
+          "titleUrl": "https://pixabay.com/sound-effects/musical-modern-tech-logo-13492/",
+          "creator": "Aleksandr Karabanov",
+          "usage": "Raid alert",
+          "source": "Pixabay",
+          "sourceUrl": "https://pixabay.com/users/muzaproduction-24990238/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=13492",
+          "info": "Sound Effect by Aleksandr Karabanov from Pixabay"
+        }
+      ]
+    },
+    {
+      "title": "🎬 Video & Visual Assets",
+      "items": [
+        {
+          "title": "Snow Falling Overlay",
+          "titleUrl": "https://pixabay.com/videos/snowfall-snow-snowing-snow-fall-140842/",
+          "creator": "Placidplace",
+          "usage": "Christmas Snow Overlay Intro",
+          "source": "Pixabay",
+          "sourceUrl": "https://pixabay.com/users/placidplace-25572496/?utm_source=link-attribution&utm_medium=referral&utm_campaign=video&utm_content=140842",
+          "info": "Video by Iris, Helen, silvy from Pixabay"
+        }
+      ]
+    }
+  ]
+}
